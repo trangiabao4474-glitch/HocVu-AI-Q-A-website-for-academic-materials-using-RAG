@@ -1,0 +1,4 @@
+﻿generatedAt,model,device,method,label,status,errorMessage,totalQuestions,answerableCount,outOfScopeCount,evaluatedCount,hits,correctRejections,recallAt1,recallAt3,recallAt5,hitRateAt5,pageRecallAt5,legacyPageRecallAt5,docRecallAt5,mrr,averageLatencyMs,p95LatencyMs,rejectionRate,falseRejectionRate
+2026-12-15 15:59:25.917263+00:00,intfloat/multilingual-e5-small,cpu,bm25,BM25,evaluated,,40,32,8,32,32,7,0.812500,1.000000,1.000000,1.000000,1.000000,1.000000,1.000000,0.906250,0.565717,0.783020,0.875000,0.187500
+2026-12-15 15:59:25.917263+00:00,intfloat/multilingual-e5-small,cpu,embedding,Semantic Search,evaluated,,40,32,8,32,32,5,0.750000,0.937500,1.000000,1.000000,1.000000,1.000000,1.000000,0.854167,44.758167,55.497530,0.625000,0.062500
+2026-12-15 15:59:25.917263+00:00,intfloat/multilingual-e5-small,cpu,hybrid,Hybrid Search,evaluated,,40,32,8,32,32,3,0.750000,1.000000,1.000000,1.000000,1.000000,1.000000,1.000000,0.875000,37.246543,42.655410,0.375000,0.062500

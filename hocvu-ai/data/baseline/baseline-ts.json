@@ -1,0 +1,76 @@
+{
+  "generatedAt": "2026-12-15T15:38:37.700Z",
+  "datasetName": "Bộ câu hỏi đánh giá HocVu AI (40 câu)",
+  "totalQuestions": 40,
+  "methods": {
+    "bm25": {
+      "method": "bm25",
+      "label": "BM25 (Từ khóa tiếng Việt)",
+      "status": "evaluated",
+      "evaluatedCount": 32,
+      "totalQuestions": 40,
+      "answerableCount": 32,
+      "outOfScopeCount": 8,
+      "correctRejections": 8,
+      "docRecallAt5": 1,
+      "pageRecallAt5": 1,
+      "errorExamples": []
+    },
+    "embedding": {
+      "method": "embedding",
+      "label": "Embedding (multilingual-e5-small)",
+      "status": "evaluated",
+      "evaluatedCount": 32,
+      "totalQuestions": 40,
+      "answerableCount": 32,
+      "outOfScopeCount": 8,
+      "correctRejections": 8,
+      "docRecallAt5": 0.9688,
+      "pageRecallAt5": 0.9688,
+      "errorExamples": [
+        {
+          "id": "Q21",
+          "question": "Việc ghi danh môn học chia làm mấy vòng và vòng nào mở tự do cho mọi người?",
+          "category": "paraphrase",
+          "expectedDocName": "Quy định Đăng ký học phần (Dữ liệu minh họa)",
+          "expectedPages": [
+            2
+          ],
+          "missReason": "wrong_document",
+          "retrievedTop5": [
+            {
+              "chunkId": "quy-dinh-hoc-bong-khuyen-khich-h-p3-c2",
+              "docName": "Quy định Học bổng khuyến khích học tập (Dữ liệu minh họa)",
+              "pageNumber": 3,
+              "score": 0.8424
+            },
+            {
+              "chunkId": "quy-dinh-bao-luu-ket-qua-hoc-tap-p3-c2",
+              "docName": "Quy định Bảo lưu kết quả học tập (Dữ liệu minh họa)",
+              "pageNumber": 3,
+              "score": 0.8347
+            },
+            {
+              "chunkId": "quy-dinh-hoc-bong-khuyen-khich-h-p2-c1",
+              "docName": "Quy định Học bổng khuyến khích học tập (Dữ liệu minh họa)",
+              "pageNumber": 2,
+              "score": 0.8324
+            },
+            {
+              "chunkId": "quy-dinh-hoc-bong-khuyen-khich-h-p2-c2",
+              "docName": "Quy định Học bổng khuyến khích học tập (Dữ liệu minh họa)",
+              "pageNumber": 2,
+              "score": 0.8323
+            },
+            {
+              "chunkId": "quy-dinh-hoc-bong-khuyen-khich-h-p1-c1",
+              "docName": "Quy định Học bổng khuyến khích học tập (Dữ liệu minh họa)",
+              "pageNumber": 1,
+              "score": 0.832
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

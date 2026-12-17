@@ -1,0 +1,48 @@
+.evaluation { display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); }
+.evaluation .row, .eval-actions, .eval-info { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.eval-actions .secondary, .eval-actions .primary { width: auto; margin: 0; padding: 10px 14px; font-size: 14px; }
+.eval-actions button:disabled { opacity: .65; }
+.eval-info { margin-top: 14px; gap: 6px; overflow-wrap: anywhere; }
+.eval-info svg:nth-of-type(2) { margin-left: 10px; }
+.chart { display: grid; gap: 15px; margin: 24px 0; }
+.chart > div { display: grid; grid-template-columns: 145px 1fr 65px; align-items: center; gap: 16px; font-size: 14px; }
+.chart strong { text-align: right; }
+.track, .track > div { height: 13px; border-radius: 6px; background: #eef2fa; }
+.track .bm25 { background: #3965ee; }
+.track .embedding { background: #795bdc; }
+.track .hybrid { background: #0f9987; }
+.evaluation table { width: 100%; text-align: right; white-space: nowrap; font-size: 14px; }
+.evaluation tr { border-bottom: 1px solid var(--line); }
+.evaluation th, .evaluation td { padding: 12px; }
+.evaluation th:first-child { text-align: left; }
+.evaluation thead { background: var(--soft); color: #495974; }
+.evaluation .metadata { margin-top: 14px; }
+.metric-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+.metric-card { font-size: 14px; }
+.metric-card dl { margin-top: 10px; }
+.metric-card dl div { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.metric-card dt { color: #50627f; }
+.metric-card dd { font-weight: 600; }
+.metric-card summary { color: #ac4511; cursor: pointer; font-weight: 600; padding-top: 12px; }
+.metric-card p, .metric-card ol { margin-top: 10px; }
+.metric-card ol { list-style: decimal; padding-left: 18px; font-size: 13px; color: var(--muted); }
+@media(max-width:1024px) {
+  .metric-grid { grid-template-columns: 1fr; }
+  .qa .methods button { padding-inline: 8px; }
+}
+@media(max-width:600px) {
+  .qa .methods svg { display: none; }
+  .qa .methods button { font-size: 12px; padding-inline: 7px; }
+  .chart > div { grid-template-columns: 104px 1fr 50px; gap: 8px; font-size: 12px; }
+  .results .methods button { font-size: 12px; padding-inline: 6px; }
+  .eval-actions .primary { width: 100%; }
+  .eval-actions .secondary { flex: 1; font-size: 13px; padding: 9px 4px; }
+  .evaluation th:first-child { position: sticky; left: 0; background: white; }
+  .eval-info { font-size: 13px; }
+  .eval-info svg { display: none; }
+}
+@media(max-width:360px) {
+  .qa .methods button { padding-inline: 4px; }
+  .qa .composer { padding-inline: 7px; }
+  .qa .primary { width: 36px; }
+}

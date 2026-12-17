@@ -1,0 +1,66 @@
+[
+  {
+    "question": "Trường tiếp nhận giấy tờ bảo lưu ở phòng nào?",
+    "answerable": true
+  },
+  {
+    "question": "Bị cảnh báo học vụ có được học 20 tín chỉ trong kỳ tới không?",
+    "answerable": true
+  },
+  {
+    "question": "Mức GPA 3.60 ứng với học bổng nào?",
+    "answerable": true
+  },
+  {
+    "question": "Quá hạn nhập học lại thì có bị buộc thôi học không?",
+    "answerable": true
+  },
+  {
+    "question": "Điểm F có ảnh hưởng tới việc xét học bổng không?",
+    "answerable": true
+  },
+  {
+    "question": "Khi nào phải gửi yêu cầu phúc khảo học bổng?",
+    "answerable": true
+  },
+  {
+    "question": "Một lớp học phần có thể bị hủy không?",
+    "answerable": true
+  },
+  {
+    "question": "Trúng tuyển trao đổi sinh viên có thể tạm dừng học không?",
+    "answerable": true
+  },
+  {
+    "question": "Điểm chuẩn ngành luật năm nay là bao nhiêu?",
+    "answerable": false
+  },
+  {
+    "question": "Sinh viên làm thẻ thư viện ở đâu?",
+    "answerable": false
+  },
+  {
+    "question": "Cách đăng ký câu lạc bộ nhiếp ảnh?",
+    "answerable": false
+  },
+  {
+    "question": "Có học bổng đi du học tại Nhật Bản không?",
+    "answerable": false
+  },
+  {
+    "question": "Quy định đăng ký chỗ giữ xe theo tháng là gì?",
+    "answerable": false
+  },
+  {
+    "question": "Điểm thi đầu vào hệ liên thông được tính ra sao?",
+    "answerable": false
+  },
+  {
+    "question": "Nhà trường có cấp email miễn phí không?",
+    "answerable": false
+  },
+  {
+    "question": "Lịch nghỉ Tết năm nay là khi nào?",
+    "answerable": false
+  }
+]
